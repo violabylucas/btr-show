@@ -86,41 +86,33 @@ function place(element, x, y) {
   element.style.top = `${y}%`;
 }
 
-// Approximate switch centres measured from the Illustrator screenshot.
-// Array order corresponds to folder numbers 01–22.
-// Array order determines the folder numbers, from 01 to 22.
+// Desktop positions in percentages: [left, top].
+// Array order matches the printed switch numbers, 01–23.
 const switchPositions = [
-  [225, 489], // 01 — previously 21
-  [257, 422], // 02 — previously 22
-  [213, 335], // 03 — previously 01
-  [280, 311], // 04
-  [291, 230], // 05
-  [356, 230], // 06
-  [465, 236], // 07
-  [524, 300], // 08
-  [605, 311], // 09
-  [715, 306], // 10
-  [735, 459], // 11
-  [745, 565], // 12
-  [690, 634], // 13
-  [716, 743], // 14
-  [610, 712], // 15
-  [540, 759], // 16
-  [441, 743], // 17
-  [351, 770], // 18
-  [275, 765], // 19
-  [280, 656], // 20
-  [195, 668], // 21 — previously 19
-  [202, 596]  // 22 — previously 20
+  [ 9, 56], // 01 — left, below the centre
+  [ 8, 39], // 02
+  [ 6, 25], // 03
+  [17, 24], // 04 — inset from 03
+  [14,  8], // 05
+  [29, 13], // 06 — dips below the top row
+  [39,  6], // 07
+  [53,  9], // 08
+  [66,  5], // 09
+  [78,  6], // 10
+  [83, 21], // 11 — inset from 12
+  [94, 19], // 12
+  [94, 33], // 13
+  [92, 48], // 14
+  [87, 62], // 15 — inset on the lower right
+  [93, 76], // 16
+  [82, 81], // 17
+  [79, 91], // 18
+  [68, 91], // 19
+  [51, 90], // 20
+  [41, 83], // 21 — raised relative to the bottom row
+  [28, 81], // 22
+  [12, 82]  // 23 — lower left
 ];
-
-// Spread the folders towards the edges to free up the centre.
-const folderLayout = {
-  left: 7,
-  right: 95,
-  top: 7,
-  bottom: 91
-};
 
 function buildFolders() {
   const folders = $("#folders");
@@ -128,24 +120,18 @@ function buildFolders() {
 
   folders.replaceChildren();
 
-  switchPositions.forEach(([sourceX, sourceY], index) => {
+  switchPositions.forEach(([x, y], index) => {
     const fileNumber = String(index + 1).padStart(2, "0");
+    const title = titles[index] ?? "Case study to be named";
     const folder = document.createElement("span");
     const icon = document.createElement("span");
 
     folder.className = "folder";
-    folder.title = `${fileNumber} — ${titles[index]}`;
+    folder.title = `${fileNumber} — ${title}`;
+
     icon.className = "folder-icon";
     icon.setAttribute("aria-hidden", "true");
     folder.append(icon, fileNumber);
-
-    const x = folderLayout.left
-      + ((sourceX - 195) / (762 - 195))
-      * (folderLayout.right - folderLayout.left);
-
-    const y = folderLayout.top
-      + ((sourceY - 230) / (770 - 230))
-      * (folderLayout.bottom - folderLayout.top);
 
     place(folder, x, y);
     folders.append(folder);
