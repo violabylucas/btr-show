@@ -1,0 +1,102 @@
+import re
+import sys
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from queue import Empty, Queue
+
+import serial
+
+ROOT = Path(__file__).resolve().parent
+HOST = "127.0.0.1"
+PORT = 8000
+
+subscribers = set()
+subscribers_lock = threading.Lock()
+
+
+def read_pico(pico):
+    pending = bytearray()
+
+    try:
+        while True:
+            chunk = pico.read_until(b"\n")
+            if not chunk:
+                continue
+
+            # A serial timeout can split a line across reads.
+            pending.extend(chunk)
+            if not pending.endswith(b"\n"):
+                continue
+
+            line = pending.decode("utf-8", errors="replace").strip()
+            pending.clear()
+
+            # Ignore I2C status, OPEN/CLOSED messages, and other debug output.
+            if not re.fullmatch(r"CASE:\d+", line):
+                continue
+
+            print(f"Pico → {line}", flush=True)
+
+            with subscribers_lock:
+                for inbox in subscribers:
+                    inbox.put(line)
+
+    except (serial.SerialException, OSError) as exc:
+        print(f"Serial connection lost: {exc}", flush=True)
+        print("Reconnect the Pico and restart bridge.py.", flush=True)
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def do_GET(self):
+        if self.path != "/pico-events":
+            return super().do_GET()
+
+        inbox = Queue()
+
+        with subscribers_lock:
+            subscribers.add(inbox)
+
+        try:
+            self.send_response(200)
+            self.send_header("Content-Type", "text/event-stream")
+            self.send_header("Cache-Control", "no-cache")
+            self.end_headers()
+
+            self.wfile.write(b": connected\n\n")
+            self.wfile.flush()
+
+            while True:
+                try:
+                    line = inbox.get(timeout=10)
+                    message = f"data: {line}\n\n".encode("utf-8")
+                except Empty:
+                    message = b": keepalive\n\n"
+
+                self.wfile.write(message)
+                self.wfile.flush()
+
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+        finally:
+            with subscribers_lock:
+                subscribers.discard(inbox)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        raise SystemExit("Usage: python bridge.py /dev/cu.usbmodemYOUR_PORT")
+
+    handler = partial(Handler, directory=str(ROOT))
+
+    try:
+        with serial.Serial(sys.argv[1], 115200, timeout=1) as pico:
+            with ThreadingHTTPServer((HOST, PORT), handler) as server:
+                threading.Thread(target=read_pico, args=(pico,), daemon=True).start()
+                print(f"Website: http://{HOST}:{PORT}/", flush=True)
+                server.serve_forever()
+    except KeyboardInterrupt:
+        print("\nBridge stopped.")
+    except (serial.SerialException, OSError) as exc:
+        raise SystemExit(f"Could not start bridge: {exc}")

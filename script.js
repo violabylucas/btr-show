@@ -1,53 +1,42 @@
-const groups = [
-  {
-    label: "ARTIST INSPIRATION",
-    titles: [
-      "Walthamstow Tapestry",
-      "David Hockney — A Year in Normandie",
-      "The Keiskamma Tapestry",
-      "A Stitch in Time",
-      "Coruscant Tapestry",
-      "Overlord Embroidery"
-    ]
-  },
-  {
-    label: "REPLICAS",
-    titles: [
-      "1066: A Medieval Mosaic",
-      "Alderney Bayeux Tapestry",
-      "Britain’s Bayeux Tapestry"
-    ]
-  },
-  {
-    label: "MODERN HISTORY",
-    titles: [
-      "The AI Tapestry",
-      "The Trollers v the Scrollers"
-    ]
-  },
-  {
-    label: "POLITICAL COMMENTARY",
-    titles: [
-      "The Franco-British Loan",
-      "Modern Bayeux Tapestry — Iraq War",
-      "The Birmingham Tapestry",
-      "Bye-EU Tapestry",
-      "The Black Gold Tapestry"
-    ]
-  },
-  {
-    label: "MERCHANDISE",
-    titles: ["Liberty", "Farage Tie"]
-  },
-  {
-    label: "ADVERTISEMENT",
-    titles: [
-      "Ta-Pastry",
-      "Specsavers",
-      "Mastercard’s Payeux Tapestry",
-      "Game of Thrones Tapestry"
-    ]
-  }
+const categories = {
+  artist: "Artist inspiration",
+  replicas: "Replicas and reinterpretations",
+  modern: "Modern history",
+  political: "Political commentary",
+  merchandise: "Merchandise",
+  advertisement: "Advertisement"
+};
+
+// [switch number, title, primary category, optional secondary category]
+const caseStudies = [
+  [ 1, "Walthamstow Tapestry", "artist"],
+  [ 2, "David Hockney — A Year in Normandie", "artist"],
+  [ 3, "The Keiskamma Tapestry", "artist"],
+  [ 4, "A Stitch in Time", "artist"],
+  [ 5, "Coruscant Tapestry", "artist"],
+  [ 6, "Overlord Embroidery", "artist"],
+
+  [ 7, "1066: A Medieval Mosaic", "replicas"],
+  [ 8, "Alderney Bayeux Tapestry", "replicas"],
+  [ 9, "Britain’s Bayeux Tapestry", "replicas"],
+  [10, "The Great Tapestry of Scotland", "replicas"],
+
+  [11, "The AI Tapestry", "modern", "replicas"],
+  [12, "The Trollers v the Scrollers", "modern", "political"],
+
+  [13, "The Franco-British Loan", "political"],
+  [14, "Modern Bayeux Tapestry — Iraq War", "political"],
+  [15, "The Birmingham Tapestry", "political"],
+  [16, "Bye-EU Tapestry", "political"],
+  [17, "The Black Gold Tapestry", "political"],
+
+  [18, "Farage Tie", "merchandise", "political"],
+  [19, "Liberty", "merchandise"],
+
+  [20, "Ta-Pastry", "advertisement"],
+  [21, "Specsavers", "advertisement"],
+  [22, "Mastercard’s Payeux Tapestry", "advertisement"],
+  [23, "Game of Thrones Tapestry", "advertisement"]
 ];
 
 const fragments = [
@@ -116,26 +105,70 @@ const switchPositions = [
 
 function buildFolders() {
   const folders = $("#folders");
-  const titles = groups.flatMap((group) => group.titles);
-
   folders.replaceChildren();
 
-  switchPositions.forEach(([x, y], index) => {
-    const fileNumber = String(index + 1).padStart(2, "0");
-    const title = titles[index] ?? "Case study to be named";
+  for (const [id, title, primary, secondary] of caseStudies) {
+    const [x, y] = switchPositions[id - 1];
+    const fileNumber = String(id).padStart(2, "0");
+
     const folder = document.createElement("span");
-    const icon = document.createElement("span");
-
     folder.className = "folder";
-    folder.title = `${fileNumber} — ${title}`;
+    folder.dataset.switch = fileNumber;
+    folder.dataset.category = primary;
 
+    if (secondary) {
+      folder.dataset.secondaryCategory = secondary;
+    }
+
+    const categoryText = secondary
+      ? `${categories[primary]}; also ${categories[secondary]}`
+      : categories[primary];
+
+    folder.title = `${fileNumber} — ${title} (${categoryText})`;
+
+    const icon = document.createElement("span");
     icon.className = "folder-icon";
     icon.setAttribute("aria-hidden", "true");
-    folder.append(icon, fileNumber);
 
+    folder.append(icon, fileNumber);
     place(folder, x, y);
     folders.append(folder);
+  }
+}
+
+function picoIdToCaseId(picoId) {
+  if (!Number.isInteger(picoId)) return null;
+
+  if (picoId >= 1 && picoId <= 13) return picoId;
+  if (picoId >= 15 && picoId <= 24) return picoId - 1;
+
+  return null; // Skip the faulty input and any unexpected IDs.
+}
+
+function handlePicoLine(line) {
+  const match = /^CASE:(\d+)$/.exec(line.trim());
+  if (!match) return;
+
+  const caseId = picoIdToCaseId(Number(match[1]));
+  if (caseId === null) return;
+
+  const study = caseStudies.find(([id]) => id === caseId);
+  const number = String(caseId).padStart(2, "0");
+  const folder = document.querySelector(`.folder[data-switch="${number}"]`);
+
+  if (!study || !folder) return;
+
+  document.querySelectorAll(".folder.is-selected").forEach((item) => {
+    item.classList.remove("is-selected");
   });
+  folder.classList.add("is-selected");
+
+  const title = study[1];
+  console.log(`Pico ${match[1]} → folder ${number}: ${title}`);
+
+  window.dispatchEvent(new CustomEvent("bayeux:case-selected", {
+    detail: { caseId, title }
+  }));
 }
 
 function setTitleBar(bar, title) {
@@ -582,3 +615,11 @@ for (let y = 0; y < rows; y += 1) {
 
 buildFolders();
 playCollage();
+
+if (location.hostname === "127.0.0.1" && location.port === "8000") {
+  const picoEvents = new EventSource("/pico-events");
+
+  picoEvents.addEventListener("message", (event) => {
+    handlePicoLine(event.data);
+  });
+}
