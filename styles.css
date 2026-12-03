@@ -397,3 +397,73 @@ body {
   outline: 2px solid #854631;
   outline-offset: 3px;
 }
+
+/* Shared case-study intro: same frame and title bar as the collage. */
+#desktop .case-intro-window {
+  left: 50%;
+  top: 50%;
+  width: 35cqw;
+  transform: translate(-50%, -50%);
+  z-index: 20;
+}
+
+.case-intro-body {
+  min-height: 7.1cqw;
+  padding: 1.15cqw 1.25cqw;
+  color: #483c2e;
+  font: 1.04cqw / 1.42 "Courier New", monospace;
+}
+
+.case-loading-track {
+  display: grid;
+  grid-template-columns: repeat(14, minmax(0, 1fr));
+  gap: 0.35cqw;
+  height: 2.1cqw;
+  padding: 0.3cqw;
+  border: 1px solid #857763;
+  background: #e9deca;
+}
+
+.case-loading-track span.is-filled {
+  border: 1px solid #785040;
+  background: #995d49;
+}
+
+.case-loading-label {
+  margin: 0.65cqw 0 0;
+}
+
+.case-intro-question {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.case-intro-window.is-question .case-intro-body {
+  font-size: 1.35cqw;
+}
+
+.case-loading-dots::after {
+  content: ".";
+  animation: case-loading-dots 1.55s steps(1, end) infinite;
+}
+
+@keyframes case-loading-dots {
+  0% {
+    content: ".";
+  }
+
+  33.333% {
+    content: "..";
+  }
+
+  66.667% {
+    content: "...";
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .case-loading-dots::after {
+    animation: none;
+    content: "...";
+  }
+}

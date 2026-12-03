@@ -29,8 +29,8 @@ const caseStudies = [
   [15, "The Birmingham Tapestry", "political"],
   [16, "Bye-EU Tapestry", "political"],
   [17, "The Black Gold Tapestry", "political"],
+  [18, "Farage Tie", "political", "merchandise"],
 
-  [18, "Farage Tie", "merchandise", "political"],
   [19, "Liberty", "merchandise"],
 
   [20, "Ta-Pastry", "advertisement"],
@@ -180,6 +180,121 @@ function setTitleBar(bar, title) {
   bar.append(filename);
 }
 
+const categoryQuestions = {
+  artist: "What would the Tapestry look like in the hands of another artist?",
+  replicas: "What would the Tapestry look like if it were remade?",
+  modern: "What would the Tapestry look like if it told a story from modern history?",
+  political: "What would the Tapestry look like as political commentary?",
+  merchandise: "What would the Tapestry look like as merchandise?",
+  advertisement: "What would the Tapestry look like in an advertisement?"
+};
+
+let collageStopped = false;
+let stopCollage = () => Promise.resolve();
+let introRun = 0;
+let introWindow = null;
+
+async function showCaseIntro({ caseId }) {
+  const study = caseStudies.find(([id]) => id === caseId);
+  if (!study) return;
+
+  const [, title, category] = study;
+  const question = categoryQuestions[category];
+  if (!question) return;
+
+  // A new press replaces the previous intro, rather than queueing behind it.
+  const run = ++introRun;
+  introWindow?.remove();
+  introWindow = null;
+
+  await stopCollage();
+  if (run !== introRun) return;
+
+  const panel = document.createElement("div");
+  panel.className = "window collage-window case-intro-window";
+
+  const bar = document.createElement("div");
+  bar.className = "title-bar";
+  setTitleBar(bar, "loading.txt");
+
+  const body = document.createElement("div");
+  body.className = "case-intro-body";
+
+  const track = document.createElement("div");
+  track.className = "case-loading-track";
+  track.setAttribute("aria-hidden", "true");
+
+  const blocks = Array.from({ length: 14 }, () => {
+    const block = document.createElement("span");
+    track.append(block);
+    return block;
+  });
+
+  const label = document.createElement("p");
+  label.className = "case-loading-label";
+  label.setAttribute("role", "status");
+  label.textContent = "Loading";
+
+    const dots = document.createElement("span");
+    dots.className = "case-loading-dots";
+    dots.setAttribute("aria-hidden", "true");
+    label.append(dots);
+
+  body.append(track, label);
+  panel.append(bar, body);
+  $("#desktop").append(panel);
+  introWindow = panel;
+
+  // This is a staged transition, not a measure of network progress.
+  const still = reducedMotion.matches;
+  const duration = still ? 700 : 2000 + Math.random() * 2500;
+
+  if (still) {
+    await sleep(duration);
+    if (run !== introRun) return;
+  } else {
+    const start = performance.now();
+
+    for (const [index, block] of blocks.entries()) {
+      const due = start + duration * ((index + 1) / blocks.length);
+      await sleep(Math.max(0, due - performance.now()));
+      if (run !== introRun) return;
+      block.classList.add("is-filled");
+    }
+
+    // Give the completed bar a brief moment on screen.
+    await sleep(100);
+    if (run !== introRun) return;
+  }
+
+  setTitleBar(bar, "question.txt");
+  panel.classList.add("is-question");
+
+  const text = document.createElement("p");
+  text.className = "case-intro-question";
+  body.replaceChildren(text);
+
+  if (reducedMotion.matches) {
+    text.textContent = question;
+  } else {
+    text.classList.add("is-typing");
+
+    for (const character of question) {
+      if (run !== introRun) return;
+      text.textContent += character;
+      await sleep(16 + Math.random() * 18);
+    }
+
+    if (run !== introRun) return;
+    text.classList.remove("is-typing");
+  }
+
+  // The future case-study barrage can listen for this event.
+  window.dispatchEvent(new CustomEvent("bayeux:intro-complete", {
+    detail: { caseId, title, category }
+  }));
+}
+
 function drawPlaceholder(fragment, isDetail) {
   const marks = Array.from({ length: 42 }, (_, i) => {
     const x = i * 15;
@@ -248,6 +363,64 @@ async function playCollage() {
   }
 
   const allWindows = [...artWindows.map((item) => item.window), noteWindow];
+
+    let fadeInProgress = null;
+
+  function fadeScene() {
+    if (fadeInProgress) return fadeInProgress;
+
+    fadeInProgress = (async () => {
+      for (const element of [...allWindows].reverse()) {
+        if (element.hidden) continue;
+
+        if (!reducedMotion.matches) {
+          const fade = element.animate(
+            [{ opacity: getComputedStyle(element).opacity }, { opacity: 0 }],
+            { duration: 140, fill: "forwards" }
+          );
+
+          await fade.finished;
+          element.hidden = true;
+          fade.cancel();
+        } else {
+          element.hidden = true;
+        }
+
+        // Clear any opacity captured during an interrupted entrance.
+        element.style.removeProperty("opacity");
+      }
+    })().finally(() => {
+      fadeInProgress = null;
+    });
+
+    return fadeInProgress;
+  }
+
+  stopCollage = () => {
+    if (collageStopped) return fadeInProgress ?? Promise.resolve();
+    collageStopped = true;
+
+    // If the normal fade is already running, let it finish.
+    if (fadeInProgress) return fadeInProgress;
+
+    for (const element of allWindows) {
+      if (element.hidden) continue;
+
+      // Preserve the exact position and opacity before cancelling motion.
+      const computed = getComputedStyle(element);
+      const transform = computed.transform;
+      const opacity = computed.opacity;
+
+      element.style.transform = transform;
+      element.style.opacity = opacity;
+
+      for (const animation of element.getAnimations()) {
+        animation.cancel();
+      }
+    }
+
+    return fadeScene();
+  };
 
   allWindows.forEach((element, index) => {
     element.classList.add("collage-window");
@@ -478,6 +651,7 @@ for (let y = 0; y < rows; y += 1) {
   }
 
   async function openAndPlace(element, [dx, dy], populate) {
+    if (collageStopped) return;
     element.hidden = false;
 
     if (reducedMotion.matches) {
@@ -488,29 +662,40 @@ for (let y = 0; y < rows; y += 1) {
     const offset = `translate(${dx}cqw, ${dy}cqw)`;
     element.style.transform = offset;
 
-    await element.animate(
-      [
-        { opacity: 0, transform: `${offset} scale(.98)` },
-        { opacity: 1, transform: offset }
-      ],
-      { duration: 180, easing: "ease-out" }
-    ).finished;
+    try {
+      await element.animate(
+        [
+          { opacity: 0, transform: `${offset} scale(.98)` },
+          { opacity: 1, transform: offset }
+        ],
+        { duration: 180, easing: "ease-out" }
+      ).finished;
 
-    await sleep(130);
-    populate();
-    await sleep(160);
+      await sleep(130);
+      if (collageStopped) return;
+      populate();
 
-    const slide = element.animate(
-      [{ transform: offset }, { transform: "none" }],
-      { duration: 480, easing: "cubic-bezier(.22,.75,.22,1)", fill: "forwards" }
-    );
+      await sleep(160);
+      if (collageStopped) return;
 
-    await slide.finished;
-    element.style.transform = "none";
-    slide.cancel();
+      const slide = element.animate(
+        [{ transform: offset }, { transform: "none" }],
+        { duration: 480, easing: "cubic-bezier(.22,.75,.22,1)", fill: "forwards" }
+      );
+
+      await slide.finished;
+      if (collageStopped) return;
+      element.style.transform = "none";
+      slide.cancel();
+    } catch (error) {
+      // Cancelling an in-flight animation rejects its finished promise.
+      if (!collageStopped || error.name !== "AbortError") throw error;
+    }
   }
 
   async function typeNote(text) {
+    if (collageStopped) return;
+
     if (reducedMotion.matches) {
       note.textContent = text;
       return;
@@ -519,6 +704,8 @@ for (let y = 0; y < rows; y += 1) {
     note.classList.add("is-typing");
 
     for (const character of text) {
+      if (collageStopped) return;
+
       if (reducedMotion.matches) {
         note.textContent = text;
         break;
@@ -528,7 +715,7 @@ for (let y = 0; y < rows; y += 1) {
       await sleep(character === "\n" ? 280 : 22 + Math.random() * 32);
     }
 
-    note.classList.remove("is-typing");
+    if (!collageStopped) note.classList.remove("is-typing");
   }
 
   // Load both images once. If one fails, the other can still run.
@@ -542,6 +729,8 @@ for (let y = 0; y < rows; y += 1) {
     }
   }
 
+    if (collageStopped) return;
+
   if (!availableScenes.length) {
     setTitleBar(noteWindow.querySelector(".title-bar"), "image sources.txt");
     placeWindow(noteWindow, [33, 22, 34]);
@@ -553,7 +742,7 @@ for (let y = 0; y < rows; y += 1) {
 
   let sceneIndex = 0;
 
-  while (true) {
+    while (!collageStopped) {
     const scene = availableScenes[sceneIndex];
     const still = reducedMotion.matches;
     const vary = (amount) => still ? 0 : (Math.random() - 0.5) * amount;
@@ -590,23 +779,16 @@ for (let y = 0; y < rows; y += 1) {
       });
     }
 
-    await openAndPlace(noteWindow, [2, 1], () => {});
+        await openAndPlace(noteWindow, [2, 1], () => {});
     await typeNote(scene.note);
 
-    if (reducedMotion.matches) return;
+    if (collageStopped || reducedMotion.matches) return;
 
     await sleep(6500);
+    if (collageStopped) return;
 
-    for (const element of [...allWindows].reverse()) {
-      if (!reducedMotion.matches) {
-        await element.animate(
-          [{ opacity: 1 }, { opacity: 0 }],
-          { duration: 140 }
-        ).finished;
-      }
-
-      element.hidden = true;
-    }
+    await fadeScene();
+    if (collageStopped) return;
 
     sceneIndex = (sceneIndex + 1) % availableScenes.length;
     await sleep(260);
@@ -614,7 +796,16 @@ for (let y = 0; y < rows; y += 1) {
 }
 
 buildFolders();
-playCollage();
+
+window.addEventListener("bayeux:case-selected", (event) => {
+  showCaseIntro(event.detail).catch((error) => {
+    console.error("Could not show case intro:", error);
+  });
+});
+
+playCollage().catch((error) => {
+  console.error("Could not play collage:", error);
+});
 
 if (location.hostname === "127.0.0.1" && location.port === "8000") {
   const picoEvents = new EventSource("/pico-events");
