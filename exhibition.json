@@ -1,0 +1,3253 @@
+{
+  "schema_version": "1.0",
+  "presentation": {
+    "default": "question → opening answer + lead detail",
+    "navigation": "nonlinear",
+    "guided_route": false
+  },
+  "thread_key": {
+    "Source": "Madder red; solid arrow",
+    "Echo": "Woad blue; solid line",
+    "Counterpoint": "Weld gold; dashed line"
+  },
+  "cases": [
+    {
+      "id": "01",
+      "branch": "Artist inspiration",
+      "title": "The Walthamstow Tapestry",
+      "central_question": "Can an ordinary life be told as an epic?",
+      "opening_answer": "Perry follows a life from birth to death. The names along the way are not kings or conquerors, but brands.",
+      "hero_element_id": "01.A",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "02",
+      "branch": "Artist inspiration",
+      "title": "A Year in Normandie",
+      "central_question": "What happens when seasons replace battles?",
+      "opening_answer": "David Hockney keeps the long view but changes what moves it forward: a familiar landscape changes with the seasons.",
+      "hero_element_id": "02.A",
+      "source_ids": [
+        "S04",
+        "S05"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "03",
+      "branch": "Artist inspiration",
+      "title": "The Keiskamma Tapestry",
+      "central_question": "Who tells the story of conquest?",
+      "opening_answer": "Stitchers in South Africa’s Eastern Cape use a monumental historical form to give their communities’ experience a place in the record.",
+      "hero_element_id": "03.A",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "04",
+      "branch": "Artist inspiration",
+      "title": "Magna Carta (An Embroidery)",
+      "central_question": "What happens when an editable history is stitched in place?",
+      "opening_answer": "Cornelia Parker embroidered the Wikipedia article, not the charter itself. Its links remain visible, but they no longer go anywhere.",
+      "hero_element_id": "04.A",
+      "source_ids": [
+        "S09",
+        "S10"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "05",
+      "branch": "Artist inspiration",
+      "title": "The Coruscant Tapestry",
+      "central_question": "What does a film saga become when you walk along it?",
+      "opening_answer": "Aled Lewis retells six Star Wars films in cross-stitch. The screen story survives, but its pace now belongs to the viewer.",
+      "hero_element_id": "05.A",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "06",
+      "branch": "Artist inspiration",
+      "title": "Overlord Embroidery",
+      "central_question": "What changes when the Channel crossing goes the other way?",
+      "opening_answer": "Bayeux follows a crossing from Normandy to England. Overlord borrows the form to commemorate an Allied crossing from Britain to Normandy.",
+      "hero_element_id": "06.A",
+      "source_ids": [
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "07",
+      "branch": "Replicas",
+      "title": "1066: A Medieval Mosaic",
+      "central_question": "How much can you change before a copy stops being a copy?",
+      "opening_answer": "Michael and Rachael Linton keep Bayeux recognisable while replacing thread with tiny steel pieces from knitting machinery.",
+      "hero_element_id": "07.A",
+      "source_ids": [
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "08",
+      "branch": "Replicas",
+      "title": "Alderney Bayeux Tapestry Finale",
+      "central_question": "Who gets to finish a story whose ending is missing?",
+      "opening_answer": "Alderney’s stitchers imagine what follows the surviving embroidery—and put clues to their own islands in the margins.",
+      "hero_element_id": "08.B",
+      "source_ids": [
+        "S19",
+        "S20",
+        "S21"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "09",
+      "branch": "Replicas",
+      "title": "Britain’s Bayeux Tapestry",
+      "central_question": "What else gets copied when you copy an object?",
+      "opening_answer": "One figure’s underwear reveals an unexpected intermediary: the Victorian stitchers were working from photographs as well as an embroidery.",
+      "hero_element_id": "09.A",
+      "source_ids": [
+        "S22",
+        "S23"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "10",
+      "branch": "Replicas",
+      "title": "The Great Tapestry of Scotland",
+      "central_question": "Who belongs in a national history?",
+      "opening_answer": "Scotland’s tapestry borrows a way of telling history in stitch, not the plot. Battles sit alongside the lives of people who farmed, fished and worked in mills.",
+      "hero_element_id": "10.B",
+      "source_ids": [
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "11",
+      "branch": "Modern history",
+      "title": "The AI Tapestry",
+      "central_question": "What if a tapestry never had a final scene?",
+      "opening_answer": "Tristan Hotham writes an AI history in Bayeux’s visual language. The cloth is code, the scenes open into sources, and the timeline can grow.",
+      "hero_element_id": "11.A",
+      "source_ids": [
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": [
+        "Replicas"
+      ]
+    },
+    {
+      "id": "12",
+      "branch": "Modern history",
+      "title": "The Trollers v the Scrollers",
+      "central_question": "What would a tapestry make of life online?",
+      "opening_answer": "Edith Pritchett’s title casts trolling and scrolling as a contest. What might a Bayeux-style account of our own moment preserve or make ridiculous?",
+      "hero_element_id": "12.A",
+      "source_ids": [
+        "S30",
+        "S31"
+      ],
+      "publication_status": "title-led preview",
+      "secondary_branches": [
+        "Political commentary"
+      ]
+    },
+    {
+      "id": "13",
+      "branch": "Political commentary",
+      "title": "The Birmingham Tapestry",
+      "central_question": "What happens when a party writes its opponent’s history?",
+      "opening_answer": "The Conservatives use 61 satirical scenes to frame the first two years of Labour government in the voice of a historical chronicle.",
+      "hero_element_id": "13.A",
+      "source_ids": [
+        "S32",
+        "S33",
+        "S34"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "14",
+      "branch": "Political commentary",
+      "title": "Bye-EU Tapestry",
+      "central_question": "How does a newspaper turn negotiation into conquest?",
+      "opening_answer": "The Sun casts EU membership as a stitch-up and turns Brexit into a mock-medieval story of defeat, resistance and release.",
+      "hero_element_id": "14.A",
+      "source_ids": [
+        "S35",
+        "S36"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "15",
+      "branch": "Political commentary",
+      "title": "The Black Gold Tapestry",
+      "central_question": "Can a history of oil end without choosing a winner?",
+      "opening_answer": "Sandra Sawatzky tells a history of what oil made possible and what it cost. Her final figure looks towards an oil derrick and wind turbines.",
+      "hero_element_id": "15.A",
+      "source_ids": [
+        "S37",
+        "S38",
+        "S39"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "16",
+      "branch": "Political commentary",
+      "title": "Modern Bayeux Tapestry – Iraq War",
+      "central_question": "Can a military chronicle argue against recruitment?",
+      "opening_answer": "Darren Cullen borrows the shape of a military chronicle for an anti-recruitment comic, rather than a commemorative embroidery.",
+      "hero_element_id": "16.A",
+      "source_ids": [
+        "S40"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "17",
+      "branch": "Political commentary",
+      "title": "The Franco-British Loan",
+      "central_question": "Can you change an object’s meaning without changing the object?",
+      "opening_answer": "France and Britain presented an embroidery about conquest as a sign of cooperation. Its setting and public role changed, not its design.",
+      "hero_element_id": "17.A",
+      "source_ids": [
+        "S41",
+        "S36",
+        "S42",
+        "S43"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "18",
+      "branch": "Merchandise",
+      "title": "Liberty × British Museum Bayeux Collection",
+      "central_question": "What survives when a story becomes a pattern?",
+      "opening_answer": "Liberty takes fragments from a continuous story and makes them repeat. The narrative border becomes the edge of fabric a maker can cut and use.",
+      "hero_element_id": "18.A",
+      "source_ids": [
+        "S44",
+        "S45"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "19",
+      "branch": "Merchandise",
+      "title": "Nigel Farage’s Bayeux Tapestry Tie",
+      "central_question": "Can a wearer turn a pattern into a political statement?",
+      "opening_answer": "A tie doesn’t need to be designed as campaign material to become political. Farage wore it at a by-election and publicly explained the historical association.",
+      "hero_element_id": "19.A",
+      "source_ids": [
+        "S46"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": [
+        "Political commentary"
+      ]
+    },
+    {
+      "id": "20",
+      "branch": "Advertisement",
+      "title": "Greggs Ta-Pastry",
+      "central_question": "What happens when a sausage roll gets an epic?",
+      "opening_answer": "Greggs gives its sausage roll an origin, struggles and triumphs. The joke works because the embroidery takes the product so seriously.",
+      "hero_element_id": "20.A",
+      "source_ids": [
+        "S47",
+        "S48",
+        "S49"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "21",
+      "branch": "Advertisement",
+      "title": "Specsavers Bayeux Campaign",
+      "central_question": "How much of a tapestry do you need to make a joke?",
+      "opening_answer": "Specsavers reduces Bayeux to one familiar figure and gives its slogan a medieval twist.",
+      "hero_element_id": "21.A",
+      "source_ids": [
+        "S50",
+        "S51"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "22",
+      "branch": "Advertisement",
+      "title": "Mastercard’s Payeux Tapestry",
+      "central_question": "When does a history become a sales forecast?",
+      "opening_answer": "Mastercard begins with ways people once paid and ends with ways it imagines people will pay. The same cloth makes a forecast look like the next chapter.",
+      "hero_element_id": "22.B",
+      "source_ids": [
+        "S52"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    },
+    {
+      "id": "23",
+      "branch": "Advertisement",
+      "title": "Game of Thrones Tapestry",
+      "central_question": "How can a fictional world promote a real place?",
+      "opening_answer": "Tourism bodies commissioned a tapestry about Westeros to tell visitors something about Northern Ireland. A television story became a museum object.",
+      "hero_element_id": "23.A",
+      "source_ids": [
+        "S53",
+        "S54"
+      ],
+      "publication_status": "editorial draft",
+      "secondary_branches": []
+    }
+  ],
+  "elements": [
+    {
+      "id": "01.CLAIM",
+      "case_id": "01",
+      "type": "opening_answer",
+      "label": "Can an ordinary life be told as an epic?",
+      "copy": "Perry follows a life from birth to death. The names along the way are not kings or conquerors, but brands.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "id": "01.A",
+      "case_id": "01",
+      "type": "detail",
+      "label": "Birth to death",
+      "copy": "The Seven Ages of Man gives ordinary life the span of a monumental narrative.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "01.B",
+      "case_id": "01",
+      "type": "detail",
+      "label": "Brand names",
+      "copy": "Notice how commercial names sit beside life events. The gallery reads this as a portrait of our emotional attachment to brands.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "01.C",
+      "case_id": "01",
+      "type": "detail",
+      "label": "From drawing to loom",
+      "copy": "Perry’s drawings were coloured digitally, prepared by Factum Arte and woven in Belgium by Flanders Tapestries.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "01.NOTES",
+      "case_id": "01",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "The 2009 original is approximately 3 × 15 metres; the smaller edition is a separate object. Factum records seven preparatory drawings and fourteen yarn colours. Consumer identity is the documented theme; a direct response to the financial crisis is not established. Treat Bayeux as a comparison alongside other visual influences.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "id": "02.CLAIM",
+      "case_id": "02",
+      "type": "opening_answer",
+      "label": "What happens when seasons replace battles?",
+      "copy": "David Hockney keeps the long view but changes what moves it forward: a familiar landscape changes with the seasons.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "id": "02.A",
+      "case_id": "02",
+      "type": "detail",
+      "label": "The panorama",
+      "copy": "An installation view shows how visitors move along the approximately 90-metre work.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S04",
+        "S05"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "02.B",
+      "case_id": "02",
+      "type": "detail",
+      "label": "Two seasons",
+      "copy": "Compare recurring trees or buildings in two verified details. What changes while the landscape stays recognisable?",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S04",
+        "S05"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "02.C",
+      "case_id": "02",
+      "type": "detail",
+      "label": "Screen to wall",
+      "copy": "The frieze is a physical print from iPad paintings, not an embroidery.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S04",
+        "S05"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "02.NOTES",
+      "case_id": "02",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Made around 2020–21, with a later Serpentine exhibition in 2026. Distinguish artwork dates from display dates. Landscape and slow looking are supported themes; a climate campaign or specific lockdown commissioning story is not established here.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "id": "03.CLAIM",
+      "case_id": "03",
+      "type": "opening_answer",
+      "label": "Who tells the story of conquest?",
+      "copy": "Stitchers in South Africa’s Eastern Cape use a monumental historical form to give their communities’ experience a place in the record.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S06",
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "id": "03.A",
+      "case_id": "03",
+      "type": "detail",
+      "label": "Frontier conflict",
+      "copy": "Use a verified British conquest detail to ask whose experience the composition follows.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "03.B",
+      "case_id": "03",
+      "type": "detail",
+      "label": "Collective labour",
+      "copy": "Credit the Keiskamma Art Project’s stitchers as makers and Carol Hofmeyr as founder and organiser. A signature detail is a visual target, not a cleared asset.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "03.C",
+      "case_id": "03",
+      "type": "detail",
+      "label": "Public memory",
+      "copy": "Parliament and retrospective displays bring this local historical account to different audiences.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "03.NOTES",
+      "case_id": "03",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Approximately 120 metres; reports describe around 100 women. Early exhibition and completion dates vary between sources. Rural livelihoods, oral history and HIV/AIDS illuminate the wider project, not necessarily every scene. Keep the Altarpiece and Democracy Tapestries separate.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S06",
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "id": "04.CLAIM",
+      "case_id": "04",
+      "type": "opening_answer",
+      "label": "What happens when an editable history is stitched in place?",
+      "copy": "Cornelia Parker embroidered the Wikipedia article, not the charter itself. Its links remain visible, but they no longer go anywhere.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S09",
+        "S10"
+      ]
+    },
+    {
+      "id": "04.A",
+      "case_id": "04",
+      "type": "detail",
+      "label": "Blue links",
+      "copy": "A familiar web feature becomes inert thread: the article is held at one moment.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S09",
+        "S10"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "04.B",
+      "case_id": "04",
+      "type": "detail",
+      "label": "Named stitchers",
+      "copy": "Use captioned contributions to show why the makers matter in a work about law and liberty.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S09",
+        "S10"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "04.C",
+      "case_id": "04",
+      "type": "detail",
+      "label": "Charter within an article",
+      "copy": "The charter passes through several forms: historical document, online image, embroidered image.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S09",
+        "S10"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "04.NOTES",
+      "case_id": "04",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Made in 2015 for the 800th anniversary from the 15 June 2014 Wikipedia version. Approximately 13 metres; around 200 contributors. Ruskin School of Art commissioned it with the British Library; partners included Fine Cell Work. Reporting differs on exact Snowden and Assange word assignments. Wallpaper* used A Stitch in Time as its article headline.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S09",
+        "S10"
+      ]
+    },
+    {
+      "id": "05.CLAIM",
+      "case_id": "05",
+      "type": "opening_answer",
+      "label": "What does a film saga become when you walk along it?",
+      "copy": "Aled Lewis retells six Star Wars films in cross-stitch. The screen story survives, but its pace now belongs to the viewer.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "id": "05.A",
+      "case_id": "05",
+      "type": "detail",
+      "label": "Stitch grid",
+      "copy": "Zoom from a continuous sequence to the pixel-like unit of cross-stitch.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S11",
+        "S12"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "05.B",
+      "case_id": "05",
+      "type": "detail",
+      "label": "Aurebesh border",
+      "copy": "Film quotations in fictional writing invite a different kind of reading.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S11",
+        "S12"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "05.C",
+      "case_id": "05",
+      "type": "detail",
+      "label": "Gallery context",
+      "copy": "Made for Lewis’s Such Pixels exhibition rather than a destination-marketing commission.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S11",
+        "S12"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "05.NOTES",
+      "case_id": "05",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "2014; 30 feet by 13 inches, cotton thread on continuous fabric. The artist documents Episodes I–VI, a custom pixel-star reverse and explicit Bayeux inspiration. Do not equate the six-film scope with the entire present-day franchise.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "id": "06.CLAIM",
+      "case_id": "06",
+      "type": "opening_answer",
+      "label": "What changes when the Channel crossing goes the other way?",
+      "copy": "Bayeux follows a crossing from Normandy to England. Overlord borrows the form to commemorate an Allied crossing from Britain to Normandy.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S13",
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "id": "06.A",
+      "case_id": "06",
+      "type": "detail",
+      "label": "The crossing",
+      "copy": "Compare the two directions without equating the politics or purposes of the campaigns.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "06.B",
+      "case_id": "06",
+      "type": "detail",
+      "label": "Archive to appliqué",
+      "copy": "Sandra Lawrence worked from photographs, sometimes combining several for one composition. Appliqué layers cut fabric onto a background.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "06.C",
+      "case_id": "06",
+      "type": "detail",
+      "label": "The commission",
+      "copy": "Lord Dulverton’s stated commemorative aims help explain the choices in what is shown.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "06.NOTES",
+      "case_id": "06",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Commissioned in 1968, completed in 1974; 83 metres and 34 panels. Lawrence designed it; Royal School of Needlework stitched it; a committee reviewed designs. Identify actual photographic references before pairing them with individual panels.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S13",
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "id": "07.CLAIM",
+      "case_id": "07",
+      "type": "opening_answer",
+      "label": "How much can you change before a copy stops being a copy?",
+      "copy": "Michael and Rachael Linton keep Bayeux recognisable while replacing thread with tiny steel pieces from knitting machinery.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S16",
+        "S17",
+        "S18"
+      ]
+    },
+    {
+      "id": "07.A",
+      "case_id": "07",
+      "type": "detail",
+      "label": "Steel up close",
+      "copy": "Pull back from the individual metal pieces to reveal the larger scene.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "07.B",
+      "case_id": "07",
+      "type": "detail",
+      "label": "Recognisable image",
+      "copy": "Compare a verified mosaic scene with the medieval original: is fidelity in the image or the material?",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "07.C",
+      "case_id": "07",
+      "type": "detail",
+      "label": "Industrial offcuts",
+      "copy": "A material discarded by textile machinery becomes the building block of a historical image.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "07.NOTES",
+      "case_id": "07",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Exhibition accounts describe around three million pieces and decades of work, starting in 1979. Approximately 64 metres is reported, but one listing prints 64 feet. Verify dimensions and any claimed added finale before publication. Reused material does not demonstrate a measured environmental benefit.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S16",
+        "S17",
+        "S18"
+      ]
+    },
+    {
+      "id": "08.CLAIM",
+      "case_id": "08",
+      "type": "opening_answer",
+      "label": "Who gets to finish a story whose ending is missing?",
+      "copy": "Alderney’s stitchers imagine what follows the surviving embroidery—and put clues to their own islands in the margins.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S19",
+        "S20",
+        "S21"
+      ]
+    },
+    {
+      "id": "08.A",
+      "case_id": "08",
+      "type": "detail",
+      "label": "Four imagined scenes",
+      "copy": "The sequence reaches coronation and then an outline of the future White Tower. It is not proof of the original ending.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S19",
+        "S20",
+        "S21"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "08.B",
+      "case_id": "08",
+      "type": "detail",
+      "label": "Island animals",
+      "copy": "A puffin, donkey and toad mark Alderney, Guernsey and Jersey in the borders.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S19",
+        "S20",
+        "S21"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "08.C",
+      "case_id": "08",
+      "type": "detail",
+      "label": "Library stitching",
+      "copy": "More than 400 contributors made the project a way to bring people into the library and discuss Norman history.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S19",
+        "S20",
+        "S21"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "08.NOTES",
+      "case_id": "08",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Kate Russell initiated the project; Pauline Black designed it and Robin Whicker worked on inscriptions. Completed in 2013, just under three metres. The project account identifies deliberate anachronism. Distinguish project documentation from historical verification.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S19",
+        "S20",
+        "S21"
+      ]
+    },
+    {
+      "id": "09.CLAIM",
+      "case_id": "09",
+      "type": "opening_answer",
+      "label": "What else gets copied when you copy an object?",
+      "copy": "One figure’s underwear reveals an unexpected intermediary: the Victorian stitchers were working from photographs as well as an embroidery.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S22",
+        "S23"
+      ]
+    },
+    {
+      "id": "09.A",
+      "case_id": "09",
+      "type": "detail",
+      "label": "The changed figure",
+      "copy": "Compare original, photographic reference and replica if all three are cleared. Reading Museum traces the alteration to the photographic source.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S22",
+        "S23"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "09.B",
+      "case_id": "09",
+      "type": "detail",
+      "label": "Stitched names",
+      "copy": "A signature or inscription opens up the authorship of the copy rather than treating its makers as anonymous.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S22",
+        "S23"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "09.C",
+      "case_id": "09",
+      "type": "detail",
+      "label": "Tour and display",
+      "copy": "The wish for an English copy, its touring history and eventual continuous display all changed who could encounter it.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S22",
+        "S23"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "09.NOTES",
+      "case_id": "09",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Elizabeth Wardle and the Leek Embroidery Society made the replica in 1885–86; Reading Museum records 35 credited women and identifies drawing and assembly labour. Reading acquired it in 1895. If the photograph cannot be shown, label that evidence gap rather than implying two images prove who made the alteration.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S22",
+        "S23"
+      ]
+    },
+    {
+      "id": "10.CLAIM",
+      "case_id": "10",
+      "type": "opening_answer",
+      "label": "Who belongs in a national history?",
+      "copy": "Scotland’s tapestry borrows a way of telling history in stitch, not the plot. Battles sit alongside the lives of people who farmed, fished and worked in mills.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S24",
+        "S25",
+        "S26"
+      ]
+    },
+    {
+      "id": "10.A",
+      "case_id": "10",
+      "type": "detail",
+      "label": "St Margaret",
+      "copy": "Her panel takes the visitor beyond the Conquest to someone whose family fled north.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "10.B",
+      "case_id": "10",
+      "type": "detail",
+      "label": "Working lives",
+      "copy": "Pair a verified everyday-life panel with a political event to show what the project counts as history.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "10.C",
+      "case_id": "10",
+      "type": "detail",
+      "label": "Many makers",
+      "copy": "Distinguish originator Alexander McCall Smith, designer Andrew Crummy, historian Alistair Moffat, coordinator Dorie Wilkie and volunteers.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "10.NOTES",
+      "case_id": "10",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "First unveiled in 2013; 160 panels; around a thousand stitchers. Prestonpans was the immediate project stimulus and Bayeux a documented design influence. The permanent Galashiels centre opened in 2021. National history does not itself establish a party or independence position.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S24",
+        "S25",
+        "S26"
+      ]
+    },
+    {
+      "id": "11.CLAIM",
+      "case_id": "11",
+      "type": "opening_answer",
+      "label": "What if a tapestry never had a final scene?",
+      "copy": "Tristan Hotham writes an AI history in Bayeux’s visual language. The cloth is code, the scenes open into sources, and the timeline can grow.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S27",
+        "S28",
+        "S29"
+      ]
+    },
+    {
+      "id": "11.A",
+      "case_id": "11",
+      "type": "detail",
+      "label": "Selectable scenes",
+      "copy": "Separate a mock-Latin caption, historical explanation and linked evidence.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "11.B",
+      "case_id": "11",
+      "type": "detail",
+      "label": "Simulated stitches",
+      "copy": "Programmed shapes imitate filled stitching and broken outlines without tracing the original figures.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "11.C",
+      "case_id": "11",
+      "type": "detail",
+      "label": "An editable ending",
+      "copy": "Show a dated release or verified border joke to foreground choices about breakthroughs, failures and omissions.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "11.NOTES",
+      "case_id": "11",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Archived October 2026 release describes 21 scenes; live count may change. The maker discloses machine assistance. Keep asserted code and text licences separate; check actual asset coverage. Scene sources are not independently validated by their inclusion.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S27",
+        "S28",
+        "S29"
+      ]
+    },
+    {
+      "id": "12.CLAIM",
+      "case_id": "12",
+      "type": "opening_answer",
+      "label": "What would a tapestry make of life online?",
+      "copy": "Edith Pritchett’s title casts trolling and scrolling as a contest. What might a Bayeux-style account of our own moment preserve or make ridiculous?",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S30",
+        "S31"
+      ]
+    },
+    {
+      "id": "12.A",
+      "case_id": "12",
+      "type": "detail",
+      "label": "The title",
+      "copy": "The published wording supports the rivalry framing, not a specific interpretation of the images.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S30",
+        "S31"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "12.B",
+      "case_id": "12",
+      "type": "detail",
+      "label": "Scene and caption",
+      "copy": "Pending inspection of the original; record an exact scene, caption and credit before writing this detail.",
+      "status": "pending",
+      "case_source_ids": [
+        "S30",
+        "S31"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "12.C",
+      "case_id": "12",
+      "type": "detail",
+      "label": "The interface",
+      "copy": "Check whether the interaction itself plays on scrolling. Do not assume it does.",
+      "status": "pending",
+      "case_source_ids": [
+        "S30",
+        "S31"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "12.NOTES",
+      "case_id": "12",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Original Guardian interactive did not return readable content in the research pass. Indexed date 5 September 2026. Publish only a title-led preview until inspected; do not assume physical stitching or invent scene order. Keep the political commentary cross-classification distinct from verified content.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S30",
+        "S31"
+      ]
+    },
+    {
+      "id": "13.CLAIM",
+      "case_id": "13",
+      "type": "opening_answer",
+      "label": "What happens when a party writes its opponent’s history?",
+      "copy": "The Conservatives use 61 satirical scenes to frame the first two years of Labour government in the voice of a historical chronicle.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S32",
+        "S33",
+        "S34"
+      ]
+    },
+    {
+      "id": "13.A",
+      "case_id": "13",
+      "type": "detail",
+      "label": "A partisan caption",
+      "copy": "Here Burnham Raiseth Tax is an identifiable official poster. Treat its message as party satire, not an independently verified account.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S32",
+        "S33",
+        "S34"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "13.B",
+      "case_id": "13",
+      "type": "detail",
+      "label": "Conference audience",
+      "copy": "The party conference tells us who first encountered the work and in what political setting.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S32",
+        "S33",
+        "S34"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "13.C",
+      "case_id": "13",
+      "type": "detail",
+      "label": "Portable satire",
+      "copy": "The party shop’s posters, mugs and tea towels make scenes circulate beyond the conference.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S32",
+        "S33",
+        "S34"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "13.NOTES",
+      "case_id": "13",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "October 2026; approximately 88 feet reported. Conservative Party is publisher or commissioning body; individual artist, supplier and fabrication technique remain unverified. Separate product photos from original display imagery.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S32",
+        "S33",
+        "S34"
+      ]
+    },
+    {
+      "id": "14.CLAIM",
+      "case_id": "14",
+      "type": "opening_answer",
+      "label": "How does a newspaper turn negotiation into conquest?",
+      "copy": "The Sun casts EU membership as a stitch-up and turns Brexit into a mock-medieval story of defeat, resistance and release.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S35",
+        "S36"
+      ]
+    },
+    {
+      "id": "14.A",
+      "case_id": "14",
+      "type": "detail",
+      "label": "A broken sword",
+      "copy": "Cameron’s voyage and return turn negotiation into the language of military defeat.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S35",
+        "S36"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "14.B",
+      "case_id": "14",
+      "type": "detail",
+      "label": "Chosen signs of victory",
+      "copy": "Blue passports and Theresa May belong to the publisher’s framing, not the museum’s own description of Brexit.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S35",
+        "S36"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "14.C",
+      "case_id": "14",
+      "type": "detail",
+      "label": "A proposed loan",
+      "copy": "The 2018 news of a possible loan helped give the newspaper an occasion for the pastiche.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S35",
+        "S36"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "14.NOTES",
+      "case_id": "14",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Published in January 2018; Oliver Harvey is the article’s bylined journalist, not a verified illustrator. No physical embroidery established. Distinguish the editorial position from fact claims and from the later realised loan.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S35",
+        "S36"
+      ]
+    },
+    {
+      "id": "15.CLAIM",
+      "case_id": "15",
+      "type": "opening_answer",
+      "label": "Can a history of oil end without choosing a winner?",
+      "copy": "Sandra Sawatzky tells a history of what oil made possible and what it cost. Her final figure looks towards an oil derrick and wind turbines.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S37",
+        "S38",
+        "S39"
+      ]
+    },
+    {
+      "id": "15.A",
+      "case_id": "15",
+      "type": "detail",
+      "label": "Janus",
+      "copy": "The two-faced figure holds alternative futures together rather than declaring the transition complete.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S37",
+        "S38",
+        "S39"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "15.B",
+      "case_id": "15",
+      "type": "detail",
+      "label": "Main image and border",
+      "copy": "A vehicle associated with Ford and an accident below it place ingenuity and consequence in one frame.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S37",
+        "S38",
+        "S39"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "15.C",
+      "case_id": "15",
+      "type": "detail",
+      "label": "Film to embroidery",
+      "copy": "Sawatzky’s shift of medium and years of making slow down an industrial history often told as acceleration.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S37",
+        "S38",
+        "S39"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "15.NOTES",
+      "case_id": "15",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Research began in 2008; finished in 2017, about 67 metres. Calgary’s oil economy, the Gulf spill and the later addition of wind turbines texture the artist’s stated ambitions. Catalogue imagery of prehistoric creatures is not evidence that petroleum chiefly derives from dinosaurs. Credit catalogue photographs individually.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S37",
+        "S38",
+        "S39"
+      ]
+    },
+    {
+      "id": "16.CLAIM",
+      "case_id": "16",
+      "type": "opening_answer",
+      "label": "Can a military chronicle argue against recruitment?",
+      "copy": "Darren Cullen borrows the shape of a military chronicle for an anti-recruitment comic, rather than a commemorative embroidery.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S40"
+      ]
+    },
+    {
+      "id": "16.A",
+      "case_id": "16",
+      "type": "detail",
+      "label": "The comic",
+      "copy": "Cullen’s description of Join the Army establishes the purpose more precisely than the visual resemblance alone.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S40"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "16.B",
+      "case_id": "16",
+      "type": "detail",
+      "label": "Long paper print",
+      "copy": "Find one verified detail in the correct strip. Do not substitute Cullen’s Bloody Sunday work or name an incident without evidence.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S40"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "16.C",
+      "case_id": "16",
+      "type": "detail",
+      "label": "An editioned object",
+      "copy": "The sale print separates the image from the sequence in which it was originally read.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S40"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "16.NOTES",
+      "case_id": "16",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Maker page gives a paper edition of 20 at 29.7 × 210 cm. The CSV’s 2013 creation date is unconfirmed. Verify publication and event identifications before release. Check the creator’s noncommercial/no-derivatives terms and notices before using assets.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S40"
+      ]
+    },
+    {
+      "id": "17.CLAIM",
+      "case_id": "17",
+      "type": "opening_answer",
+      "label": "Can you change an object’s meaning without changing the object?",
+      "copy": "France and Britain presented an embroidery about conquest as a sign of cooperation. Its setting and public role changed, not its design.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S41",
+        "S36",
+        "S42",
+        "S43"
+      ]
+    },
+    {
+      "id": "17.A",
+      "case_id": "17",
+      "type": "detail",
+      "label": "Official language",
+      "copy": "France’s friendship framing makes the diplomatic re-reading visible.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S41",
+        "S36",
+        "S42",
+        "S43"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "17.B",
+      "case_id": "17",
+      "type": "detail",
+      "label": "Reciprocal objects",
+      "copy": "Sutton Hoo material and the Lewis chessmen show what the exchange of loans involved.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S41",
+        "S36",
+        "S42",
+        "S43"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "17.C",
+      "case_id": "17",
+      "type": "detail",
+      "label": "Preservation and access",
+      "copy": "Conservation concerns complicate the diplomatic celebration; risk is not proof of transport damage.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S41",
+        "S36",
+        "S42",
+        "S43"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "17.NOTES",
+      "case_id": "17",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Separate the 2018 proposal, July 2025 announcement and 2026–27 exhibition. This is a loan, not a permanent transfer. The prior research did not inspect the original condition report. Avoid using the term homecoming as undisputed provenance.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S41",
+        "S36",
+        "S42",
+        "S43"
+      ]
+    },
+    {
+      "id": "18.CLAIM",
+      "case_id": "18",
+      "type": "opening_answer",
+      "label": "What survives when a story becomes a pattern?",
+      "copy": "Liberty takes fragments from a continuous story and makes them repeat. The narrative border becomes the edge of fabric a maker can cut and use.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S44",
+        "S45"
+      ]
+    },
+    {
+      "id": "18.A",
+      "case_id": "18",
+      "type": "detail",
+      "label": "The selvedge",
+      "copy": "The finished edge of cloth turns a storytelling margin into a practical design feature.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S44",
+        "S45"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "18.B",
+      "case_id": "18",
+      "type": "detail",
+      "label": "Selected motifs",
+      "copy": "Use a verified comet, wave or animal pairing. Liberty’s design account discusses how to retain difficult material while making desirable products.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S44",
+        "S45"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "18.C",
+      "case_id": "18",
+      "type": "detail",
+      "label": "Products in circulation",
+      "copy": "Fabric, a scarf and a furnishing show different uses; keep the full range in the archive.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S44",
+        "S45"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "18.NOTES",
+      "case_id": "18",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "2026 exhibition-linked collaboration. Credit Liberty’s design studio, Mary-Ann Dunkley and curatorial collaborators by role. Distinguish printed textiles from woven tapestry. Product imagery needs permission; claims about sustainability or full manufacturing chain are not established.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S44",
+        "S45"
+      ]
+    },
+    {
+      "id": "19.CLAIM",
+      "case_id": "19",
+      "type": "opening_answer",
+      "label": "Can a wearer turn a pattern into a political statement?",
+      "copy": "A tie doesn’t need to be designed as campaign material to become political. Farage wore it at a by-election and publicly explained the historical association.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S46"
+      ]
+    },
+    {
+      "id": "19.A",
+      "case_id": "19",
+      "type": "detail",
+      "label": "Press photograph",
+      "copy": "Keep the event visible around the tie. Steve Finn is the credited photographer, not its designer.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S46"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "19.B",
+      "case_id": "19",
+      "type": "detail",
+      "label": "The wearer’s explanation",
+      "copy": "Farage referred to invasion and Rochester’s Norman keep; attribute this reading to him.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S46"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "19.C",
+      "case_id": "19",
+      "type": "detail",
+      "label": "Reported stock shortages",
+      "copy": "Retail coverage shows the image travelling, but does not establish that one appearance caused sales or stock changes.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S46"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "19.NOTES",
+      "case_id": "19",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "November 2014 Rochester and Strood by-election. Tie manufacturer and exact retail record are unverified. Do not substitute another Bayeux tie. The political interpretation comes from use, setting and an attributed statement.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S46"
+      ]
+    },
+    {
+      "id": "20.CLAIM",
+      "case_id": "20",
+      "type": "opening_answer",
+      "label": "What happens when a sausage roll gets an epic?",
+      "copy": "Greggs gives its sausage roll an origin, struggles and triumphs. The joke works because the embroidery takes the product so seriously.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S47",
+        "S48",
+        "S49"
+      ]
+    },
+    {
+      "id": "20.A",
+      "case_id": "20",
+      "type": "detail",
+      "label": "Founder on a bicycle",
+      "copy": "Newcastle and an everyday delivery become the origin scene of a commercial epic.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S47",
+        "S48",
+        "S49"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "20.B",
+      "case_id": "20",
+      "type": "detail",
+      "label": "The vegan-roll dispute",
+      "copy": "A media controversy becomes a mock-medieval chapter. That doesn’t establish an environmental campaign.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S47",
+        "S48",
+        "S49"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "20.C",
+      "case_id": "20",
+      "type": "detail",
+      "label": "An advert in a museum",
+      "copy": "Embroidery credit and display context explain the authority the campaign borrows.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S47",
+        "S48",
+        "S49"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "20.NOTES",
+      "case_id": "20",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Eight metres, six chapters, June 2026. Greggs commissioned Hawthorne & Heaney. Great North Museum’s chapter guide covers founder, bakery, endurance, vegan debate, fandom and success. Do not infer every stitch was made by hand from promotional totals.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S47",
+        "S48",
+        "S49"
+      ]
+    },
+    {
+      "id": "21.CLAIM",
+      "case_id": "21",
+      "type": "opening_answer",
+      "label": "How much of a tapestry do you need to make a joke?",
+      "copy": "Specsavers reduces Bayeux to one familiar figure and gives its slogan a medieval twist.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S50",
+        "S51"
+      ]
+    },
+    {
+      "id": "21.A",
+      "case_id": "21",
+      "type": "detail",
+      "label": "The crop",
+      "copy": "Compare the advert with the figure traditionally associated with an arrow in Harold’s eye. Recognition does not settle identification.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S50",
+        "S51"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "21.B",
+      "case_id": "21",
+      "type": "detail",
+      "label": "Should’ve goneth",
+      "copy": "A changed verb keeps the familiar slogan recognisable while making it sound old.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S50",
+        "S51"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "21.C",
+      "case_id": "21",
+      "type": "detail",
+      "label": "The passing viewer",
+      "copy": "A rail or roadside placement shows why the message works through compression.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S50",
+        "S51"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "21.NOTES",
+      "case_id": "21",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "2026 graphic campaign, not new embroidery. Talon and Omnicom Media are verified media credits, not full creative attribution. Atlas OOH discussed the campaign but did not make it. Check for older visually similar adverts before selecting assets.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S50",
+        "S51"
+      ]
+    },
+    {
+      "id": "22.CLAIM",
+      "case_id": "22",
+      "type": "opening_answer",
+      "label": "When does a history become a sales forecast?",
+      "copy": "Mastercard begins with ways people once paid and ends with ways it imagines people will pay. The same cloth makes a forecast look like the next chapter.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S52"
+      ]
+    },
+    {
+      "id": "22.A",
+      "case_id": "22",
+      "type": "detail",
+      "label": "Historical payments",
+      "copy": "Show a verified early object or payment scene to establish the work’s timeline.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S52"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "22.B",
+      "case_id": "22",
+      "type": "detail",
+      "label": "The turn to 2030",
+      "copy": "Explicitly label historical account and Mastercard forecast; never rely on colour alone.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S52"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "22.C",
+      "case_id": "22",
+      "type": "detail",
+      "label": "Drawing and weaving",
+      "copy": "Children’s drawings and a woven execution give a material form to an automated future.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S52"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "22.NOTES",
+      "case_id": "22",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "Promotional reporting describes ten metres, 15 scenes, the final five future-facing, and Mia Hansson as creative director. Keep the project distinct from Hansson’s replica. Obtain original corporate release, verified studio spelling and full production credits. Forecasts are not evidence of adoption or environmental benefit.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S52"
+      ]
+    },
+    {
+      "id": "23.CLAIM",
+      "case_id": "23",
+      "type": "opening_answer",
+      "label": "How can a fictional world promote a real place?",
+      "copy": "Tourism bodies commissioned a tapestry about Westeros to tell visitors something about Northern Ireland. A television story became a museum object.",
+      "status": "curatorial reading",
+      "case_source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    {
+      "id": "23.A",
+      "case_id": "23",
+      "type": "detail",
+      "label": "A borrowed motif",
+      "copy": "Match a verified crown, horse or shield with its Bayeux counterpart. The museum documents the designers’ use of the original.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S53",
+        "S54"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": true
+    },
+    {
+      "id": "23.B",
+      "case_id": "23",
+      "type": "detail",
+      "label": "Linen and skilled labour",
+      "copy": "Separate linen supply, weaving and embroidery highlights. The regional story is also a story about people making the cloth.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S53",
+        "S54"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "23.C",
+      "case_id": "23",
+      "type": "detail",
+      "label": "Promotion to collection",
+      "copy": "Eight seasons, a Bayeux display and museum acquisition show the work taking on a new function.",
+      "status": "editorial draft",
+      "case_source_ids": [
+        "S53",
+        "S54"
+      ],
+      "asset_status": "not supplied",
+      "image_rights": "not cleared",
+      "default_visible": false
+    },
+    {
+      "id": "23.NOTES",
+      "case_id": "23",
+      "type": "research_and_caveats",
+      "label": "Research and caveats",
+      "copy": "An 87-metre final work, begun 2017 and expanded 2019, acquired 2020. Tourism NI and Tourism Ireland commissioned it; Jelly London illustrated, Fergusons supplied linen, Dash and Miller wove, and staff and volunteers embroidered. Do not assume it is permanently on display.",
+      "status": "internal review",
+      "case_source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    {
+      "id": "BAYEUX",
+      "case_id": null,
+      "type": "reference_object",
+      "label": "The medieval Bayeux Tapestry",
+      "copy": "The reference object, not an additional case study."
+    }
+  ],
+  "relationships": [
+    {
+      "from_id": "01.A",
+      "to_id": "01.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "01.B",
+      "to_id": "01.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "01.C",
+      "to_id": "01.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "01.NOTES",
+      "to_id": "01.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "02.A",
+      "to_id": "02.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "02.B",
+      "to_id": "02.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "02.C",
+      "to_id": "02.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "02.NOTES",
+      "to_id": "02.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "03.A",
+      "to_id": "03.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "03.B",
+      "to_id": "03.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "03.C",
+      "to_id": "03.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "03.NOTES",
+      "to_id": "03.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "04.A",
+      "to_id": "04.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "04.B",
+      "to_id": "04.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "04.C",
+      "to_id": "04.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "04.NOTES",
+      "to_id": "04.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "05.A",
+      "to_id": "05.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "05.B",
+      "to_id": "05.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "05.C",
+      "to_id": "05.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "05.NOTES",
+      "to_id": "05.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "06.A",
+      "to_id": "06.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "06.B",
+      "to_id": "06.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "06.C",
+      "to_id": "06.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "06.NOTES",
+      "to_id": "06.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "07.A",
+      "to_id": "07.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "07.B",
+      "to_id": "07.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "07.C",
+      "to_id": "07.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "07.NOTES",
+      "to_id": "07.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "08.A",
+      "to_id": "08.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "08.B",
+      "to_id": "08.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "08.C",
+      "to_id": "08.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "08.NOTES",
+      "to_id": "08.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "09.A",
+      "to_id": "09.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "09.B",
+      "to_id": "09.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "09.C",
+      "to_id": "09.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "09.NOTES",
+      "to_id": "09.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "10.A",
+      "to_id": "10.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "10.B",
+      "to_id": "10.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "10.C",
+      "to_id": "10.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "10.NOTES",
+      "to_id": "10.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "11.A",
+      "to_id": "11.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "11.B",
+      "to_id": "11.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "11.C",
+      "to_id": "11.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "11.NOTES",
+      "to_id": "11.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "12.A",
+      "to_id": "12.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "12.B",
+      "to_id": "12.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "pending"
+    },
+    {
+      "from_id": "12.C",
+      "to_id": "12.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "pending"
+    },
+    {
+      "from_id": "12.NOTES",
+      "to_id": "12.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "13.A",
+      "to_id": "13.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "13.B",
+      "to_id": "13.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "13.C",
+      "to_id": "13.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "13.NOTES",
+      "to_id": "13.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "14.A",
+      "to_id": "14.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "14.B",
+      "to_id": "14.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "14.C",
+      "to_id": "14.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "14.NOTES",
+      "to_id": "14.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "15.A",
+      "to_id": "15.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "15.B",
+      "to_id": "15.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "15.C",
+      "to_id": "15.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "15.NOTES",
+      "to_id": "15.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "16.A",
+      "to_id": "16.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "16.B",
+      "to_id": "16.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "16.C",
+      "to_id": "16.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "16.NOTES",
+      "to_id": "16.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "17.A",
+      "to_id": "17.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "17.B",
+      "to_id": "17.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "17.C",
+      "to_id": "17.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "17.NOTES",
+      "to_id": "17.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "18.A",
+      "to_id": "18.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "18.B",
+      "to_id": "18.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "18.C",
+      "to_id": "18.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "18.NOTES",
+      "to_id": "18.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "19.A",
+      "to_id": "19.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "19.B",
+      "to_id": "19.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "19.C",
+      "to_id": "19.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "19.NOTES",
+      "to_id": "19.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "20.A",
+      "to_id": "20.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "20.B",
+      "to_id": "20.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "20.C",
+      "to_id": "20.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "20.NOTES",
+      "to_id": "20.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "21.A",
+      "to_id": "21.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "21.B",
+      "to_id": "21.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "21.C",
+      "to_id": "21.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "21.NOTES",
+      "to_id": "21.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "22.A",
+      "to_id": "22.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "22.B",
+      "to_id": "22.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "22.C",
+      "to_id": "22.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "22.NOTES",
+      "to_id": "22.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "23.A",
+      "to_id": "23.CLAIM",
+      "verb": "supports",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "23.B",
+      "to_id": "23.CLAIM",
+      "verb": "develops",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "23.C",
+      "to_id": "23.CLAIM",
+      "verb": "adds context to",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "23.NOTES",
+      "to_id": "23.CLAIM",
+      "verb": "contextualises and qualifies",
+      "thread": null,
+      "status": "editorial"
+    },
+    {
+      "from_id": "01.B",
+      "to_id": "20.A",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "Questions brand devotion / gives it an epic",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "02.C",
+      "to_id": "11.B",
+      "verb": "shares a method with",
+      "thread": "Echo",
+      "visitor_label": "Two ways to build the long view digitally",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "03.B",
+      "to_id": "10.C",
+      "verb": "shares a method with",
+      "thread": "Echo",
+      "visitor_label": "See who stitches a collective history",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "04.A",
+      "to_id": "11.A",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "A fixed webpage / an expandable timeline",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "05.A",
+      "to_id": "23.A",
+      "verb": "shares a method with",
+      "thread": "Echo",
+      "visitor_label": "Two screen worlds become cloth",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "06.C",
+      "to_id": "16.A",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "Commemoration / anti-recruitment",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "07.A",
+      "to_id": "11.B",
+      "verb": "shares a method with",
+      "thread": "Echo",
+      "visitor_label": "Steel pieces / programmed shapes",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "08.A",
+      "to_id": "09.A",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "Invent an ending / copy what survives",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "09.A",
+      "to_id": "18.A",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "Inherit a change / redesign a detail",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "10.A",
+      "to_id": "08.A",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "Follow someone displaced / follow the conqueror",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "11.C",
+      "to_id": "22.B",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "Historical selection / sponsored forecast",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "12.A",
+      "to_id": "11.A",
+      "verb": "shares a method with",
+      "thread": "Echo",
+      "visitor_label": "Medieval forms for digital subjects",
+      "status": "pending",
+      "bidirectional": true
+    },
+    {
+      "from_id": "13.C",
+      "to_id": "19.A",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "Politics becomes merchandise / merchandise becomes political",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "14.C",
+      "to_id": "17.A",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "Separation / diplomatic friendship",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "15.A",
+      "to_id": "22.B",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "Competing futures / a corporate forecast",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "18.B",
+      "to_id": "19.B",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "A designer selects motifs / a wearer reframes one",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "20.B",
+      "to_id": "21.A",
+      "verb": "contrasts with",
+      "thread": "Counterpoint",
+      "visitor_label": "Expand a joke into chapters / compress history into a joke",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "23.B",
+      "to_id": "10.C",
+      "verb": "shares a method with",
+      "thread": "Echo",
+      "visitor_label": "Distributed textile labour and place",
+      "status": "curatorial reading",
+      "bidirectional": true
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "02.A",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "04.C",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S09",
+        "S10"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "05.B",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "06.C",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S13",
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "08.A",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S19",
+        "S20",
+        "S21"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "09.A",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S22",
+        "S23"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "10.C",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S24",
+        "S25",
+        "S26"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "11.B",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S27",
+        "S28",
+        "S29"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "14.A",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S35",
+        "S36"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "15.C",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S37",
+        "S38",
+        "S39"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "16.A",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S40"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "18.B",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S44",
+        "S45"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "20.C",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S47",
+        "S48",
+        "S49"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "21.A",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S50",
+        "S51"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "22.A",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S52"
+      ]
+    },
+    {
+      "from_id": "BAYEUX",
+      "to_id": "23.A",
+      "verb": "informs or is quoted by",
+      "thread": "Source",
+      "status": "documented relationship; verify exact citation",
+      "case_source_ids": [
+        "S53",
+        "S54"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.factum-arte.com/pag/107/the-walthamstow-tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.victoria-miro.com/exhibitions/400/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S03",
+      "url": "https://paragonpress.co.uk/works/the-walthamstow-tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.serpentinegalleries.org/whats-on/david-hockney-a-year-in-normandie-and-some-other-thoughts-about-painting-exhibition-serpentine-galleries/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.anothermag.com/art-photography/17082/david-hockney-a-year-in-normandie-exhibition-review-serpentine-london",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.dailymaverick.co.za/article/2022-04-12-the-keiskama-tapestry-how-the-hands-of-100-women-coaxed-a-vivid-visual-account-of-south-african-history-into-life-stitch-by-stitch/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.constitutionhill.org.za/blog/keiskamma-art-project-artworks-stitching-history-into-stories",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S08",
+      "url": "https://www.ru.ac.za/graduationgateway/honorarydoctorates/2013/carolhofmeyr/human_beings_make_art_to_find_and_give_meaning.html",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.rsa.ox.ac.uk/index.php/research/archive-detail/cornelia-parker-magna-carta-an-embroidery",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.wallpaper.com/art/a-stitch-in-time-cornelia-parkers-magna-carta-an-embroidery-on-display-at-the-british-library",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S11",
+      "url": "https://aledlewis.com/the-coruscant-tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.behance.net/gallery/14992695/The-Coruscant-Tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S13",
+      "url": "https://theddaystory.com/discover/blog/five-things-you-may-not-know-about-the-overlord-embroidery/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S14",
+      "url": "https://theddaystory.com/d-day-in-80-objects/object-70-the-overlord-embroidery/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S15",
+      "url": "https://journals.openedition.org/lisa/4934",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S16",
+      "url": "https://www.dailyinfo.co.uk/feature/14004/michael-a-linton-discusses-1066-a-medieval-mosaic",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S17",
+      "url": "https://whichmuseum.co.uk/exhibition/1066-a-medieval-mosaic-soldiers-of-oxfordshire-museum-11846",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S18",
+      "url": "https://hastingsonlinetimes.co.uk/hot-topics/home-ground/medieval-mosaic-on-display",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S19",
+      "url": "https://www.visitalderney.com/explore/attractions/alderney-bayeaux-tapestry/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S20",
+      "url": "http://www.alderneybayeuxtapestry.com/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S21",
+      "url": "https://www.bbc.com/news/world-europe-guernsey-21390820",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S22",
+      "url": "https://www.readingmuseum.org.uk/collections/britains-bayeux-tapestry/history-britains-bayeux-tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S23",
+      "url": "https://www.readingmuseum.org.uk/blog/comparing-bayeux-and-reading-tapestries",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S24",
+      "url": "https://www.greattapestryofscotland.com/two-nations-two-tapestries/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S25",
+      "url": "https://www.greattapestryofscotland.com/the-making-of-the-tapestry/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S26",
+      "url": "https://www.greattapestryofscotland.com/the-history-of-the-great-tapestry/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S27",
+      "url": "https://maps.tristanhotham.com/ai-tapestry/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S28",
+      "url": "https://github.com/Tristan-Hotham/ai-tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S29",
+      "url": "https://zenodo.org/records/23866754",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S30",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/sep/05/alternative-bayeux-tapestry-2026-edith-pritchett",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S31",
+      "url": "https://www.15minutenews.com/article/2026/09/05/282345749/the-trollers-v-the-scrollers-edith-pritchetts-bayeux-tapestry-for-the-modern-age/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S32",
+      "url": "https://www.conservatives.com/the-tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S33",
+      "url": "https://politicaladvertising.co.uk/2026/10/06/the-birmingham-tapestry/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S34",
+      "url": "https://conservativeshop.uk/products/the-birmingham-tapestry-here-burnham-raiseth-tax",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S35",
+      "url": "https://www.thesun.co.uk/news/5366747/brexit-inspired-bayeux-tapestry/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S36",
+      "url": "https://www.gov.uk/government/news/bayeux-tapestry-to-go-on-display-at-the-british-museum-in-2026",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S37",
+      "url": "https://www.theblackgoldtapestry.com/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S38",
+      "url": "https://maam.massart.edu/sites/default/files/2024-07/BlackGoldTapestry_SandraSawatzky.pdf",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S39",
+      "url": "https://stanleymuseum.uiowa.edu/black-gold-tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S40",
+      "url": "https://www.spellingmistakescostlives.com/product-page/iraq-war-bayeux-tapestry/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S41",
+      "url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/pret-de-la-tapisserie-de-bayeux-symbole-de-l-amitie-franco-britannique",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S42",
+      "url": "https://www.britishmuseum.org/exhibitions/bayeux-tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S43",
+      "url": "https://www.museumsassociation.org/museums-journal/news/2025/09/conservators-debate-bayeux-tapestry-risk-as-french-voice-fears-over-loan/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S44",
+      "url": "https://www.libertylondon.com/uk/features/culture/about-the-bayeux-tapestry-reimagined-by-liberty.html",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S45",
+      "url": "https://www.libertylondon.com/uk/brands/l/liberty/discover/the-bayeux-tapestry/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S46",
+      "url": "https://www.telegraph.co.uk/news/politics/nigel-farage/11249990/Nigel-Farages-Bayeux-Tapestry-tie-sold-out-in-online-stores.html",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S47",
+      "url": "https://www.greggs.com/news/unveiling-the-greggs-ta-pastry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S48",
+      "url": "https://www.northeastmuseums.org.uk/greatnorthmuseum/whats-on/ta-pastry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S49",
+      "url": "https://www.irishnews.com/news/uk/royal-embroiderer-spent-200-hours-making-greggs-sausage-roll-ta-pastry-IWJSFATVWJNXXLVAL4NLBKHPYE/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S50",
+      "url": "https://www.creativemoment.co/specsavers-becomes-the-latest-brand-to-reference-the-bayeux-tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S51",
+      "url": "https://atlas-ooh.com/blog/specsavers-bayeux-tapestry-ooh-campaign",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S52",
+      "url": "https://vergemagazine.co.uk/mastercards-payeux-tapestry-traces-3000-years-of-payments-history-and-imagines-how-ai-will-shop-for-us-by-2030/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S53",
+      "url": "https://www.ulstermuseum.org/stories/game-thrones-tapestry",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    },
+    {
+      "id": "S54",
+      "url": "https://www.ireland.com/en-gb/features/game-of-thrones-tapestry/",
+      "scope": "case-level research lead; verify exact passage and asset credit before publication"
+    }
+  ]
+}
