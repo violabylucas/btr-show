@@ -1693,7 +1693,7 @@ async function playCollage() {
 const mouseStyles = document.createElement("style");
 mouseStyles.textContent = `
 button.folder { appearance: none; background: transparent; border: 0;
-  padding: 0; color: inherit; cursor: pointer; z-index: 4; }
+  padding: 0; color: inherit; cursor: pointer; }
 button.folder:hover .folder-icon { filter: brightness(1.12); }
 button.folder:focus-visible, #back-to-desktop:focus-visible {
   outline: 2px solid #854631; outline-offset: 4px; }
