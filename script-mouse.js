@@ -1708,7 +1708,7 @@ document.head.append(mouseStyles);
 const backButton = document.createElement("button");
 backButton.type = "button";
 backButton.id = "back-to-desktop";
-backButton.textContent = "Back to folders · Esc";
+backButton.textContent = "Back to main (Esc)";
 backButton.hidden = true;
 $("#desktop").append(backButton);
 let returning = false;
